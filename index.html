@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меридиан — подбор туров и бронирование поездок</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%230f5e66'/><circle cx='16' cy='16' r='6' fill='%23ff7a59'/></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="#/"><span class="logo__mark"></span>Меридиан</a>
+      <button class="burger" data-action="menu" aria-label="Меню">☰</button>
+      <nav class="nav" id="nav">
+        <a href="#/" data-nav="home">Главная</a>
+        <a href="#/tours" data-nav="tours">Туры</a>
+        <a href="#/quiz" data-nav="quiz">Подбор тура</a>
+        <a href="#/favorites" data-nav="favorites">Избранное <b class="badge" id="favCount"></b></a>
+        <a href="#/compare" data-nav="compare">Сравнение <b class="badge" id="cmpCount"></b></a>
+        <a href="#/bookings" data-nav="bookings">Мои поездки <b class="badge" id="bkCount"></b></a>
+        <a href="#/contacts" data-nav="contacts">Контакты</a>
+        <button class="theme" data-action="theme" aria-label="Сменить тему">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <div><div class="logo logo--light"><span class="logo__mark"></span>Меридиан</div><p>Туры, в которые хочется вернуться.</p></div>
+      <div><h4>Разделы</h4><a href="#/tours">Каталог туров</a><a href="#/quiz">Подбор тура</a><a href="#/bookings">Мои поездки</a></div>
+      <div><h4>Связь</h4><p>8 800 000-00-00<br>hello@meridian.example<br>Ежедневно 9:00–21:00</p></div>
+    </div>
+    <div class="container footer__note">Демонстрационный проект: компания, отели, цены и отзывы вымышлены. Оплата не проводится, данные хранятся только в вашем браузере.</div>
+  </footer>
+
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

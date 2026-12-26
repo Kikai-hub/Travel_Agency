@@ -1,0 +1,46 @@
+# Фотографии
+
+Источник: Unsplash, лицензия https://unsplash.com/license (бесплатно, в том числе для коммерческих проектов).
+
+- `hero.jpg` — https://unsplash.com/photos/aerial-view-of-beach-with-mountains-4dcsLxQxSHY
+- `maldives.jpg` — https://unsplash.com/photos/brown-wooden-cottage-on-blue-body-of-water-during-daytime-k9Zeq6EH_bk
+- `turkey.jpg` — https://unsplash.com/photos/a-pool-with-palm-trees-and-a-mountain-in-the-background-K19tvLPSpoo
+- `egypt.jpg` — https://unsplash.com/photos/an-underwater-view-of-a-coral-reef-in-the-ocean-CmwrOLahoXE
+- `thailand.jpg` — https://unsplash.com/photos/boat-on-water-near-brown-rock-formation-during-daytime-qRJXGU3Ten4
+- `italy.jpg` — https://unsplash.com/photos/white-and-brown-concrete-dome-building-during-daytime-pRU-VnBVJMQ
+- `japan.jpg` — https://unsplash.com/photos/a-tall-pagoda-with-a-mountain-in-the-background-xGHlN-Wmn6k
+- `altai.jpg` — https://unsplash.com/photos/snow-covered-mountain-under-cloudy-sky-during-daytime-7-6Fhdc2LJc
+- `kamchatka.jpg` — https://unsplash.com/photos/snow-covered-mountain-under-cloudy-sky-during-daytime-VQdfE1FcMRw
+- `sochi.jpg` — https://unsplash.com/photos/cable-cars-over-snow-covered-ground-under-blue-sky-during-daytime-778lt4xbBWA
+- `uae.jpg` — https://unsplash.com/photos/burj-khalifa-and-highway-in-dubai-Fr6zexbmjmc
+- `type-beach.jpg` — https://unsplash.com/photos/lounge-chairs-on-tropical-beach-KVym2PAn1gA
+- `type-family.jpg` — https://unsplash.com/photos/man-woman-and-child-holding-hands-on-seashore-SIOdjcYotms
+- `type-culture.jpg` — https://unsplash.com/photos/gondolier-navigates-a-gondola-with-passengers-through-a-venice-canal-AtPFyeTjoNY
+- `type-active.jpg` — https://unsplash.com/photos/woman-in-black-shirt-and-black-shorts-walking-on-brown-dirt-road-during-daytime-ddWtn5a6wJA
+- `type-ski.jpg` — https://unsplash.com/photos/man-ice-skiing-on-hill-pmfJcN7RGiw
+- `about.jpg` — https://unsplash.com/photos/hikers-on-trail-toward-mountain-peaks-Yizrl9N_eDA
+- `seychelles.jpg` — https://unsplash.com/photos/large-rocks-on-the-island-jPmurJKSL_0
+- `bali.jpg` — https://unsplash.com/photos/beach-and-limestone-cliffs-in-nusa-penida-exFdOWkYBQw
+- `srilanka.jpg` — https://unsplash.com/photos/a-woman-standing-on-top-of-a-sandy-beach-next-to-palm-trees-VqPOeYqzK-M
+- `vietnam.jpg` — https://unsplash.com/photos/aerial-view-of-beach-dLkyhhC-e6Y
+- `anapa.jpg` — https://unsplash.com/photos/a-view-of-a-city-with-a-body-of-water-in-the-background-6_HQMZ4PUeM
+- `cyprus.jpg` — https://unsplash.com/photos/aerial-photography-of-seashore-oUi2tvBLInY
+- `crete.jpg` — https://unsplash.com/photos/brown-rock-formation-on-blue-sea-under-blue-sky-during-daytime-xvknd8C7Kic
+- `montenegro.jpg` — https://unsplash.com/photos/a-town-on-a-hill-by-a-lake-W1YyR-a7qOo
+- `hainan.jpg` — https://unsplash.com/photos/water-reflection-of-coconut-palm-trees-wAn4RfmXtxU
+- `spb.jpg` — https://unsplash.com/photos/water-fountain-in-front-of-white-concrete-building-during-daytime-pX43I7JF3kI
+- `kazan.jpg` — https://unsplash.com/photos/a-large-building-with-a-blue-roof-and-two-towers-_kyKlAZ7g0g
+- `istanbul.jpg` — https://unsplash.com/photos/suleymaniye-mosque-skyline-in-istanbul-2uemAqyp9rk
+- `samarkand.jpg` — https://unsplash.com/photos/a-large-building-with-many-pillars-and-arches-l3AwHYiUGG0
+- `beijing.jpg` — https://unsplash.com/photos/great-wall-of-china-on-mountains-HwY9R6_YzgM
+- `karelia.jpg` — https://unsplash.com/photos/a-river-surrounded-by-trees-s8eoWENclnQ
+- `baikal.jpg` — https://unsplash.com/photos/brown-and-white-rock-formation-on-body-of-water-during-daytime-T-ZTCAdF70E
+- `dagestan.jpg` — https://unsplash.com/photos/a-blue-lake-surrounded-by-mountains-in-the-desert-F3Ma7KseiZ4
+- `georgia.jpg` — https://unsplash.com/photos/green-mountains-at-daytime-iTMcLaE6A8k
+- `nepal.jpg` — https://unsplash.com/photos/buddhist-stupa-before-himalayan-peaks-Wj9ELwGXa6c
+- `sheregesh.jpg` — https://unsplash.com/photos/people-walking-on-snow-covered-field-during-daytime-_tuKn-iHayg
+- `elbrus.jpg` — https://unsplash.com/photos/snow-covered-mountain-under-blue-sky-ZVVVHYysicE
+- `dombay.jpg` — https://unsplash.com/photos/red-cable-car-over-green-pine-trees-during-daytime-vrPqM2OB9nA
+- `gudauri.jpg` — https://unsplash.com/photos/a-group-of-buildings-in-the-snow-with-mountains-in-the-background-eIaCn-meZS8
+- `shymbulak.jpg` — https://unsplash.com/photos/a-ski-lift-going-up-a-snowy-mountain-coNWstBMGK8
+- `alps.jpg` — https://unsplash.com/photos/snow-covered-mountains-under-blue-sky-during-daytime-pFmutjUfE1M

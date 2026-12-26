@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меридиан — заявки</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header"><div class="container header__row"><a class="logo" href="/"><span class="logo__mark"></span>Меридиан</a><span class="muted">Кабинет менеджера</span></div></header>
+  <main class="container section">
+    <form id="login" class="panel narrow">
+      <h2>Вход</h2>
+      <label>Ключ менеджера (из файла data/admin_key.txt)<input type="password" name="key" required></label>
+      <button class="btn">Войти</button>
+    </form>
+    <section id="list" hidden>
+      <div class="head"><h1>Заявки <span id="count"></span></h1><button class="btn btn--ghost btn--sm" id="reload">Обновить</button></div>
+      <div class="table-wrap"><table class="admin"><thead><tr><th>Номер</th><th>Что</th><th>Клиент</th><th>Детали</th><th>Сумма</th><th>Статус</th></tr></thead><tbody id="rows"></tbody></table></div>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="js/admin.js"></script>
+</body>
+</html>
